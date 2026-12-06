@@ -14,7 +14,52 @@
   <meta property="og:title" content="Michael Estel – Bücher, Open-Source-Werkzeuge &amp; Kontakt">
   <meta property="og:description" content="Praxisleitfäden und lokal lauffähige Open-Source-Werkzeuge für Enterprise Architecture Management (EAM), Prozesse und lokale KI.">
   <meta property="og:locale" content="de_DE">
+  <meta property="og:image" content="https://estel.email/assets/og-estel.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Michael Estel – (Kleine) Werkzeuge für komplexe Organisationen (estel.email)">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Michael Estel – Bücher, Open-Source-Werkzeuge &amp; Kontakt">
+  <meta name="twitter:description" content="Praxisleitfäden und lokal lauffähige Open-Source-Werkzeuge für Enterprise Architecture Management (EAM), Prozesse und lokale KI.">
+  <meta name="twitter:image" content="https://estel.email/assets/og-estel.png">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://estel.email/#website",
+        "url": "https://estel.email/",
+        "name": "Michael Estel – estel.email",
+        "inLanguage": "de-DE",
+        "publisher": { "@id": "https://estel.email/#autor" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://estel.email/#autor",
+        "name": "Michael Estel",
+        "url": "https://estel.email/",
+        "jobTitle": "Enterprise Architect & Fachbuchautor",
+        "sameAs": [
+          "https://www.linkedin.com/in/michael-estel/",
+          "https://github.com/Mitchel85",
+          "https://github.com/On-Premise-AI-Cockpit",
+          "https://www.amazon.de/stores/author/B0GZCMLV13"
+        ]
+      },
+      {
+        "@type": "Book",
+        "name": "Das KI-Cockpit",
+        "alternateName": "Prozesse, Zahlen und Abhängigkeiten im Blick: Souveräne Dashboards bauen mit lokaler KI",
+        "isbn": "9798144590471",
+        "inLanguage": "de",
+        "author": { "@id": "https://estel.email/#autor" },
+        "url": "https://www.amazon.de/dp/B0HSKD8WL7"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <header class="site-nav">
@@ -144,9 +189,10 @@
               <span class="badge">Enterprise Architecture</span>
               <h3>EAM Tool-Familie</h3>
               <p>
-                Werkzeuge zum Erstellen, Prüfen (MDG &amp; ArchiMate-3.2-Matrix, Auto-Repair, Textabdeckung), Vergleichen (Modell-Diff &amp; Undo), Befragen (Chat with Data) und iterativen Weiterbauen von Architekturmodellen in den Formaten
-                <code>.qea</code>, <code>.xmi</code>, <code>.json</code> und ArchiMate <code>.xml</code> (ADMBw / NAFv4) – inklusive
-                EAM AI Suite (HTML &amp; Python WebUI mit Live-Viewer), EAM Suite (ohne KI), Sichten-Archiv, ADMBw Extraktor, BPMN Studio (inkl. L3-Katalogbrücke) und MCP-Server (<code>eam-ai mcp</code>).
+                Browser- und Python-Werkzeuge zum Erstellen, Prüfen, Vergleichen und Abfragen von
+                Architekturmodellen nach NAFv4/ADMBw und ArchiMate 3.2 (<code>.qea</code>, <code>.xmi</code>,
+                <code>.json</code>, <code>.xml</code>). Umfasst EAM AI Suite, EAM Suite (ohne KI),
+                Sichten-Archiv, ADMBw Extraktor, BPMN Studio und MCP-Server.
               </p>
               <div class="project-meta">Einzeldatei-HTML (offline), SharePoint-ASPX, Python &amp; Docker</div>
             </div>
@@ -159,7 +205,7 @@
           <article class="project-card">
             <div>
               <span class="badge">Buch-Begleitpaket</span>
-              <h3>Das KI-Cockpit – Monorepo</h3>
+              <h3>Das KI-Cockpit – Begleitmaterial</h3>
               <p>
                 Alle fünf Ausbaustufen des Buchs als ausführbare Live-Demos, fiktive Beispieldaten
                 (KMU-Controlling &amp; Landesamt mit 500 Kontakten), lokale Bibliotheken (<code>/libs</code>),
@@ -190,11 +236,18 @@
           </article>
         </div>
 
-        <h3 class="sub-heading">Weitere Web-Projekte &amp; Archiv-Demos</h3>
+        <h3 class="sub-heading">Weitere Web-Projekte &amp; Werkzeuge</h3>
         <div class="compact-grid">
           <div class="compact-item">
+            <strong>KDP &amp; epubli Publisher</strong>
+            <span>Self-Publishing-Plugin für Amazon KDP, epubli (DIN A5 / VLB), A+ Content &amp; Ads</span>
+            <div class="compact-links">
+              <a href="https://github.com/Mitchel85/kdp-epubli-publisher" target="_blank" rel="noopener noreferrer">GitHub-Repo</a>
+            </div>
+          </div>
+          <div class="compact-item">
             <strong>Bienen-Dashboard</strong>
-            <span>Web-Dashboard auf GitHub Pages</span>
+            <span>Auswertung und Übersicht für die Bienenhaltung direkt im Browser</span>
             <div class="compact-links">
               <a href="https://mitchel85.github.io/bienen-dashboard/" target="_blank" rel="noopener noreferrer">Live</a>
               <a href="https://github.com/Mitchel85/bienen-dashboard" target="_blank" rel="noopener noreferrer">Repo</a>
@@ -202,7 +255,7 @@
           </div>
           <div class="compact-item">
             <strong>Multiviewer</strong>
-            <span>Browser-Werkzeug zur Mehrfachansicht</span>
+            <span>HTML, Mermaid, PlantUML und BPMN direkt auf einer Seite ansehen</span>
             <div class="compact-links">
               <a href="https://mitchel85.github.io/multiviewer/" target="_blank" rel="noopener noreferrer">Live</a>
               <a href="https://github.com/Mitchel85/multiviewer" target="_blank" rel="noopener noreferrer">Repo</a>
@@ -245,6 +298,11 @@
                 verständlicher Vermittlung – damit Teams in Verwaltung und Mittelstand
                 digitale Werkzeuge eigenständig, sicher und nachhaltig einsetzen können.
               </p>
+              <p>
+                Schwerpunkte seiner Arbeit sind Architektur-Standards (NAFv4, ADMBw, ArchiMate,
+                BPMN 2.0), prüffähige Übergabekonzepte für IT-Sicherheit und Mitbestimmung sowie
+                lokale, lizenzfreie KI-Workflows ohne Cloud-Zwang.
+              </p>
             </div>
           </div>
 
@@ -265,7 +323,7 @@
                   <a href="https://github.com/Mitchel85" target="_blank" rel="noopener noreferrer">github.com/Mitchel85</a>
                 </li>
                 <li>
-                  <span class="contact-label">GitHub (Buch-Monorepo)</span>
+                  <span class="contact-label">GitHub (Begleitmaterial)</span>
                   <a href="https://github.com/On-Premise-AI-Cockpit" target="_blank" rel="noopener noreferrer">On-Premise-AI-Cockpit</a>
                 </li>
                 <li>
